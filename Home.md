@@ -36,7 +36,7 @@ Use Cases of Extension:
 - 
 JZOS Batch Launcher is used to execute java programs in unix partition in zOS server.
 How to identify if Java programs are called?
-This is by grepping PGM=JVMLDM.
+This is by grepping PGM=JVMLDM## where ## is the Java Version.
 
 <a name="aipcompatibility"></a>
 # CAST AIP versions compatibility
